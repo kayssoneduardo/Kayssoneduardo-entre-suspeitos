@@ -21,7 +21,7 @@ function seasonPanel(data,history=[]){
  (String(p.id||'').match(/^[a-f0-9-]{36}$/i)?'<button class="back" data-social="'+esc(p.id)+'">Perfil</button>':'')+
  '<b class="es77-points">'+Number(p.points||0)+' pts</b></div>';
  return '<section class="card es77-season-card"><span class="eyebrow">TEMPORADA ATUAL · UTC</span><h2>Classificação sazonal</h2>'+
- '<p class="small muted">'+date(start)+' a '+date(end)+' (fim exclusivo) · apenas partidas públicas concluídas com voto.</p>'+
+ '<p class="small muted">'+date(start)+' a '+date(end)+' (fim exclusivo) · toda partida pública concluída entra na contagem. A pontuação da temporada exige voto registrado.</p>'+
  '<p class="small muted">Vitória +25 · derrota −25. A temporada não zera nem altera o ranking histórico.</p>'+
  (rows.length?rows.map(entry).join(''):'<p>Sem partidas válidas nesta temporada.</p>')+
  (Array.isArray(history)&&history.length?'<h3 class="es77-previous-title">Temporadas anteriores</h3>'+
